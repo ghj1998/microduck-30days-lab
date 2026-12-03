@@ -1,0 +1,29 @@
+# External cloned upstream repos (re-clone via README.md)
+repos/
+
+# Local Python virtual environments & caches
+scripts/.sim-venv/
+.venv/
+venv/
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# Large PyTorch checkpoints (keep lightweight .onnx under models/)
+models/*.pt
+models/*.pth
+models/*.ckpt
+
+# Secrets, tokens & environment files
+.env
+.env.*
+*.key
+*.pem
+*credentials*
+*token*
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
