@@ -11,6 +11,7 @@ from pathlib import Path
 WORKSPACE_ROOT = Path(__file__).resolve().parent.parent
 RL_REPO_DIR = WORKSPACE_ROOT / "repos" / "microduck_rl"
 DEFAULT_ONNX = WORKSPACE_ROOT / "models" / "microduck_walk_2000.onnx"
+VELSTAND_ONNX = WORKSPACE_ROOT / "models" / "microduck_velstand_1500.onnx"
 
 _ACTIVE_READER: "WindowsKeyReader | None" = None
 
@@ -145,6 +146,21 @@ def main() -> None:
         _wrap_viewer_launch_passive(mujoco)
 
     argv = sys.argv[1:]
+    if "--velstand" in argv:
+        argv = [a for a in argv if a != "--velstand"]
+        if "--walking" not in argv:
+            argv = ["--walking", str(VELSTAND_ONNX), *argv]
+
+    _PATH_FLAGS = (
+        "--walking", "--standing", "--sitstand", "--slope",
+        "--ground-pick", "--kick-left", "--kick-right", "--roulade",
+    )
+    for flag in _PATH_FLAGS:
+        if flag in argv:
+            idx = argv.index(flag)
+            if idx + 1 < len(argv):
+                argv[idx + 1] = str(Path(argv[idx + 1]).resolve())
+
     if not any(a in ("--walking", "--standing", "-s", "--sitstand", "-h", "--help") for a in argv):
         argv = ["--walking", str(DEFAULT_ONNX), *argv]
 
