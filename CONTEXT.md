@@ -32,25 +32,30 @@
 
 ## 4. 云端 Colab Pro 纯 CLI 训练经验与状态
 - **工具链**：在原生 Windows 安装了 **`google-colab-cli 0.8.0`**（无需 WSL），已绑定 Google OAuth；Colab 镜像内置 `/usr/local/bin/uv`。
-- **算力余额**：当前 **0 个运行中会话（`0.00/hr`）**，账户剩余 **`184.77` 计算单元**（首轮 L4 完整 2000 iters 仅耗 **`5.00`** 单元）。
+- **算力余额**：当前 **0 个运行中会话（`0.00/hr`）**，账户剩余 **`179.36` 计算单元**（两轮 L4 完整训练合计仅耗约 `10` 单元：首轮 Walk `5.00` + 次轮 VelStand `5.19`）。
 - **已验证并可复用的脚本**：已归档在 [scripts/colab/](./scripts/colab/)（`colab_setup.py`、`colab_smoke.py`、`colab_start_train_2k.py`、`colab_monitor.py`、`colab_export_onnx.py`）。
 - **5 条必避坑点**：
   1. **禁止交互式 WandB 卡死**：训练命令必须加 `--agent.logger tensorboard` 并设 `WANDB_MODE=disabled`。
   2. **防 ~90s WebSocket 断连**：不要用长时间阻塞的 `colab exec` 跑训练；必须用 `subprocess.Popen(..., stdin=subprocess.DEVNULL, start_new_session=True)` 后台脱离运行 + 短 `colab exec` 轮询。
   3. **防 ~45min 闲置回收（血泪教训）**：仅后台跑进程会让 Jupyter 内核呈 `IDLE` 状态并在 ~45 分钟被强杀回收；**必须配置每 ~12 分钟一次短 `colab exec`（`colab_monitor.py`）保活**，并顺手 `colab download` 拉回新生成的 `model_*.pt`。
-  4. **单会话占槽**：同时只能开 1 个 L4 会话（重开前确认 `colab list` 无残留）。
+  4. **单会话占槽**：同时只能开 1 个 L4 会话（重开前确认 `colab ls` / `colab sessions` 无残留）。
   5. **训完立刻停机**：导出下载完第一时间执行 `colab stop -s <name>`。
 
 ---
 
 ## 5. 本地 Windows CPU MuJoCo 仿真踩坑与复现
-- **已产出的基线模型**：[models/microduck_walk_2000.onnx](./models/microduck_walk_2000.onnx)（`793,986` 字节，输入 `[1, 61]` / 输出 `[1, 14]`，`Mjlab-Velocity-Flat-MicroDuck` 4096 envs × 2000 iters，耗时 `1h34m37s`，关键指标：`fell_over=0.2917`, `time_out=4.3333`, `mean_action_acc=0.3336`, `slip_velocity_mean=0.0217`）。
+- **已产出的基线模型**：
+  1. 纯行走策略：[models/microduck_walk_2000.onnx](./models/microduck_walk_2000.onnx)（`793,986` 字节，`[1, 61] → [1, 14]`，`Mjlab-Velocity-Flat-MicroDuck` 4096 envs × 2000 iters，耗时 `1h34m37s`，`fell_over=0.2917`, `time_out=4.3333`, `slip=0.0217`）。
+  2. 行走 + 抗摔 + 自起身策略：[models/microduck_velstand_1500.onnx](./models/microduck_velstand_1500.onnx)（`793,986` 字节，`[1, 61] → [1, 14]`，`Mjlab-VelStand-Flat-MicroDuck` 热启动 + 双教师蒸馏 4096 envs × 1500 iters，耗时 `1h45m35s`，`mean_ep_len=971.81/1000`, `nan=0`, `fallen_too_long=0.2917`）。
 - **4 个已解决的本地仿真坑点**：
   1. 独立创建 **Python 3.12 CPU 虚拟环境** `scripts/.sim-venv`（避免拖入 PyTorch/Warp CUDA 巨型依赖）。
   2. `better-actuator-models` 必须安装 `colorama` 依赖，且**必须精确锁定到上游 `uv.lock` commit `62bd8ce12154340be97e06f7f41a0ca8f116d967`**（新版接口变更会导致 `MujocoController.__init__() got an unexpected keyword argument 'vin_drop_gain'`）。
   3. 当前训出的 61D ONNX 必须传 **`--new-cmd-obs`** 参数（旧版 `infer_policy.py` 默认 51D）。
   4. Windows 键盘失灵问题：原生 `infer_policy.py` 使用 Unix `termios/tty`；已封装启动器 [scripts/run_local_sim.py](./scripts/run_local_sim.py)，同时 stub `termios`、精确替换 `infer_policy.TerminalInput = WindowsKeyReader` 并注册 MuJoCo 3D 窗口 `key_callback`，保证焦点在 3D 窗口或终端都能方向键控鸭走、按 `p` 施加推力。
-- **已知表现**：纯行走策略 `Mjlab-Velocity-Flat-MicroDuck` 平地走/转流畅，按 `p` 踢倒后无法自己站起（属正常设计，因为摔倒即终止重置；如需自起身可后续加训 `Mjlab-VelStand-Flat-MicroDuck`）。
+- **已知表现**：`microduck_walk_2000.onnx` 平地走/转流畅，按 `p` 踢倒后无法自己站起；如需踢倒自起身请加载 `microduck_velstand_1500.onnx`：
+  ```powershell
+  .\scripts\.sim-venv\Scripts\python.exe .\scripts\run_local_sim.py --walking ".\models\microduck_velstand_1500.onnx"
+  ```
 
 ---
 
