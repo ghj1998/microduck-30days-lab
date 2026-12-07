@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 490" width="960" height="490">
+  <defs>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#DC2626"/>
+    </marker>
+    <marker id="arr-blk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1F2937"/>
+    </marker>
+    <marker id="arr-amb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/>
+    </marker>
+  </defs>
+
+  <!-- Opaque Light Canvas -->
+  <rect width="960" height="490" fill="#FFFFFF" rx="12"/>
+  <rect x="8" y="8" width="944" height="474" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5" rx="10"/>
+
+  <!-- Title Bar -->
+  <rect x="8" y="8" width="944" height="48" fill="#1E293B" rx="10"/>
+  <rect x="8" y="40" width="944" height="16" fill="#1E293B"/>
+  <text x="480" y="39" text-anchor="middle" fill="#FFFFFF" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="18" font-weight="bold">整机主供电接线图（5A 保险丝与 KCD1 船型开关只串在红线上！）</text>
+
+  <!-- Correct Section Banner -->
+  <rect x="24" y="68" width="912" height="252" fill="#FFFFFF" stroke="#16A34A" stroke-width="2" rx="10"/>
+  <rect x="24" y="68" width="210" height="28" fill="#16A34A" rx="8"/>
+  <text x="129" y="87" text-anchor="middle" fill="#FFFFFF" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="bold">✅ 唯一正确接法（18AWG 硅胶线）</text>
+
+  <!-- NP-F550 Battery -->
+  <rect x="38" y="138" width="112" height="114" fill="#FEF2F2" stroke="#991B1B" stroke-width="2" rx="10"/>
+  <text x="94" y="172" text-anchor="middle" fill="#7F1D1D" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="14" font-weight="bold">NP-F550</text>
+  <text x="94" y="194" text-anchor="middle" fill="#991B1B" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="12">2S 锂电池</text>
+  <text x="94" y="216" text-anchor="middle" fill="#475569" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="11">满电 8.2~8.4V</text>
+  <text x="94" y="238" text-anchor="middle" fill="#DC2626" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="11" font-weight="bold">卡入 2.5mm 金插头</text>
+
+  <line x1="150" y1="195" x2="176" y2="195" stroke="#334155" stroke-width="3"/>
+
+  <!-- Banana PCB -->
+  <rect x="178" y="128" width="138" height="134" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="2" rx="10"/>
+  <text x="247" y="148" text-anchor="middle" fill="#1E3A8A" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="bold">banana PCB 香蕉板</text>
+  <text x="247" y="165" text-anchor="middle" fill="#475569" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="10">面对焊盘：左 GND / 右 +</text>
+  <rect x="190" y="175" width="114" height="32" fill="#FEE2E2" stroke="#DC2626" stroke-width="1.5" rx="5"/>
+  <text x="247" y="196" text-anchor="middle" fill="#DC2626" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="bold">右侧焊盘 (+)</text>
+  <rect x="190" y="219" width="114" height="32" fill="#F1F5F9" stroke="#1F2937" stroke-width="1.5" rx="5"/>
+  <text x="247" y="240" text-anchor="middle" fill="#1F2937" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="bold">左侧焊盘 (-)</text>
+
+  <!-- RED LINE PATH (Top) with 5A Fuse and KCD1 Switch -->
+  <line x1="304" y1="191" x2="346" y2="191" stroke="#DC2626" stroke-width="5" marker-end="url(#arr-red)"/>
+  <!-- Heat-shrink annotation -->
+  <rect x="336" y="116" width="268" height="24" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.2" rx="5"/>
+  <text x="470" y="132" text-anchor="middle" fill="#92400E" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="11" font-weight="bold">🔥 热缩管先穿进电线再焊！焊完套住裸露金属脚</text>
+
+  <!-- 5A Fuse -->
+  <rect x="350" y="167" width="96" height="48" fill="#FEF2F2" stroke="#DC2626" stroke-width="2" rx="8"/>
+  <text x="398" y="188" text-anchor="middle" fill="#DC2626" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="bold">5A 保险丝</text>
+  <text x="398" y="206" text-anchor="middle" fill="#991B1B" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="11">过流熔断保命</text>
+
+  <line x1="446" y1="191" x2="482" y2="191" stroke="#DC2626" stroke-width="5" marker-end="url(#arr-red)"/>
+
+  <!-- KCD1 Switch -->
+  <rect x="486" y="167" width="114" height="48" fill="#FEF2F2" stroke="#DC2626" stroke-width="2" rx="8"/>
+  <text x="543" y="188" text-anchor="middle" fill="#DC2626" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="bold">KCD1 船型开关</text>
+  <text x="543" y="206" text-anchor="middle" fill="#991B1B" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="11">红线进出两脚串联</text>
+
+  <!-- +BATT Bus Output -->
+  <line x1="600" y1="191" x2="672" y2="191" stroke="#DC2626" stroke-width="5"/>
+  <text x="638" y="181" text-anchor="middle" fill="#DC2626" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="bold">+BATT 总正</text>
+
+  <!-- BLACK LINE PATH (Bottom - Uncut Straight Through!) -->
+  <line x1="304" y1="235" x2="672" y2="235" stroke="#1F2937" stroke-width="5"/>
+  <rect x="366" y="246" width="246" height="26" fill="#F1F5F9" stroke="#475569" stroke-width="1" rx="6"/>
+  <text x="489" y="264" text-anchor="middle" fill="#0F172A" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="bold">⚫ 黑线整根不剪断，直通到底 (GND 总负)</text>
+
+  <!-- Branch Splits to HAT and WIRE_HUB -->
+  <circle cx="668" cy="191" r="5" fill="#DC2626"/>
+  <circle cx="680" cy="235" r="5" fill="#1F2937"/>
+
+  <!-- Top Branch to HAT -->
+  <path d="M 668 191 L 668 124 L 722 124" fill="none" stroke="#DC2626" stroke-width="3.5" marker-end="url(#arr-red)"/>
+  <path d="M 680 235 L 680 144 L 722 144" fill="none" stroke="#1F2937" stroke-width="3.5" marker-end="url(#arr-blk)"/>
+
+  <rect x="726" y="88" width="196" height="80" fill="#ECFDF5" stroke="#059669" stroke-width="2" rx="8"/>
+  <text x="824" y="110" text-anchor="middle" fill="#065F46" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="14" font-weight="bold">RPI Robot HAT</text>
+  <text x="824" y="130" text-anchor="middle" fill="#047857" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="11">板载降压 5V → 40Pin → Radxa</text>
+  <text x="824" y="148" text-anchor="middle" fill="#B45309" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="11" font-weight="bold">输出半双工 Signal 给 HUB ↓</text>
+
+  <!-- Signal link between HAT and HUB -->
+  <line x1="824" y1="168" x2="824" y2="206" stroke="#D97706" stroke-width="3.5" marker-end="url(#arr-amb)"/>
+  <text x="875" y="191" text-anchor="middle" fill="#B45309" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="11" font-weight="bold">Signal 信号</text>
+
+  <!-- Bottom Branch to WIRE_HUB -->
+  <path d="M 668 191 L 668 242 L 722 242" fill="none" stroke="#DC2626" stroke-width="3.5" marker-end="url(#arr-red)"/>
+  <path d="M 680 235 L 680 264 L 722 264" fill="none" stroke="#1F2937" stroke-width="3.5" marker-end="url(#arr-blk)"/>
+
+  <rect x="726" y="210" width="196" height="94" fill="#EFF6FF" stroke="#2563EB" stroke-width="2" rx="8"/>
+  <text x="824" y="232" text-anchor="middle" fill="#1E40AF" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="14" font-weight="bold">WIRE_HUB 分线板</text>
+  <text x="824" y="250" text-anchor="middle" fill="#1D4ED8" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="11">CN1 绿端子进 +BATT / GND</text>
+  <text x="824" y="268" text-anchor="middle" fill="#334155" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="11">分 4 路三线总线：</text>
+  <text x="824" y="286" text-anchor="middle" fill="#334155" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="11">右腿5 | 左腿5 | 头颈5 | IMU(200)</text>
+
+  <!-- Bottom Left: 3 Key Reminders -->
+  <rect x="24" y="334" width="444" height="134" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2" rx="10"/>
+  <text x="42" y="360" fill="#0F172A" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="14" font-weight="bold">📌 物理装配 3 条硬要求</text>
+  <text x="42" y="388" fill="#334155" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="12">1. HAT 扣上 Radxa 必须四面看齐 40Pin，错位 1 针直接烧主板！</text>
+  <text x="42" y="414" fill="#334155" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="12">2. 开机前先把 5519A 散热片贴在 Radxa 正中央大芯片 (RK3566)。</text>
+  <text x="42" y="440" fill="#334155" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="12">3. 装电池仓前，先用万用表确认香蕉板左右焊盘与电池 +/- 槽一致。</text>
+
+  <!-- Bottom Right: FATAL MISTAKE CALLOUT -->
+  <rect x="484" y="334" width="452" height="134" fill="#FEF2F2" stroke="#DC2626" stroke-width="2.5" rx="10"/>
+  <text x="710" y="358" text-anchor="middle" fill="#DC2626" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="14" font-weight="bold">❌ 新手最易踩的致命错误：红黑线同接船型开关！</text>
+
+  <rect x="514" y="376" width="100" height="44" fill="#FFFFFF" stroke="#DC2626" stroke-width="2" rx="6"/>
+  <text x="564" y="403" text-anchor="middle" fill="#0F172A" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="bold">KCD1 开关</text>
+  <line x1="496" y1="386" x2="532" y2="386" stroke="#DC2626" stroke-width="4"/>
+  <line x1="496" y1="410" x2="532" y2="410" stroke="#1F2937" stroke-width="4"/>
+  <circle cx="534" cy="386" r="4" fill="#DC2626"/>
+  <circle cx="534" cy="410" r="4" fill="#1F2937"/>
+  <text x="646" y="404" text-anchor="middle" fill="#DC2626" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="20" font-weight="bold">💥</text>
+
+  <text x="794" y="394" text-anchor="middle" fill="#991B1B" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="bold">一按开关 = 正负极直接短路！</text>
+  <text x="794" y="416" text-anchor="middle" fill="#7F1D1D" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="12">两脚开关是把同一根线“剪断串联”，</text>
+  <text x="794" y="436" text-anchor="middle" fill="#7F1D1D" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="12">绝不能一边接红线、另一边接黑线！</text>
+</svg>

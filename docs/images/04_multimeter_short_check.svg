@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520">
+  <defs>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#DC2626"/>
+    </marker>
+    <marker id="arr-blk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1F2937"/>
+    </marker>
+  </defs>
+
+  <!-- Opaque Light Canvas -->
+  <rect width="960" height="520" fill="#FFFFFF" rx="12"/>
+  <rect x="8" y="8" width="944" height="504" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5" rx="10"/>
+
+  <!-- Title Bar -->
+  <rect x="8" y="8" width="944" height="48" fill="#1E293B" rx="10"/>
+  <rect x="8" y="40" width="944" height="16" fill="#1E293B"/>
+  <text x="480" y="39" text-anchor="middle" fill="#FFFFFF" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="18" font-weight="bold">通电前必做：德力西万用表「蜂鸣档防短路 4 步体检」图解</text>
+
+  <!-- LEFT PANEL: Multimeter Illustration (~304px) -->
+  <rect x="24" y="70" width="300" height="426" fill="#FFFFFF" stroke="#475569" stroke-width="2" rx="12"/>
+  <text x="174" y="96" text-anchor="middle" fill="#0F172A" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="15" font-weight="bold">德力西 DT9205APRO 设置</text>
+
+  <!-- Reminder Pill -->
+  <rect x="38" y="108" width="272" height="32" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.5" rx="16"/>
+  <text x="174" y="129" text-anchor="middle" fill="#92400E" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="bold">全机彻底断电 + KCD1 开关拨到 I</text>
+
+  <!-- LCD Box -->
+  <rect x="44" y="152" width="260" height="76" fill="#0F172A" stroke="#334155" stroke-width="2" rx="8"/>
+  <text x="174" y="175" text-anchor="middle" fill="#4ADE80" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="bold">✅ 正常：静音 / 短嘀一声 (显示 1.)</text>
+  <text x="174" y="198" text-anchor="middle" fill="#F87171" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="bold">❌ 短路：长鸣不止 (000) 禁通电!</text>
+  <text x="174" y="218" text-anchor="middle" fill="#94A3B8" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="11">两表笔先对碰验表：响即正常</text>
+
+  <!-- Rotary Dial -->
+  <circle cx="174" cy="306" r="60" fill="#F1F5F9" stroke="#334155" stroke-width="2.5"/>
+  <circle cx="174" cy="306" r="38" fill="#1E293B"/>
+  <!-- Pointer pointing to bottom-left buzzer icon -->
+  <line x1="174" y1="306" x2="146" y2="334" stroke="#FACC15" stroke-width="6" stroke-linecap="round"/>
+  <rect x="38" y="346" width="112" height="32" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.5" rx="6"/>
+  <text x="94" y="366" text-anchor="middle" fill="#1D4ED8" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="bold">🔊 蜂鸣/二极管档</text>
+  <text x="174" y="262" text-anchor="middle" fill="#475569" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="11">大转盘对准喇叭图标</text>
+
+  <!-- Sockets -->
+  <circle cx="114" cy="414" r="16" fill="#FEE2E2" stroke="#DC2626" stroke-width="3"/>
+  <text x="114" y="419" text-anchor="middle" fill="#DC2626" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="11" font-weight="bold">+</text>
+  <text x="114" y="446" text-anchor="middle" fill="#DC2626" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="bold">红笔插 VΩmA</text>
+
+  <circle cx="234" cy="414" r="16" fill="#E2E8F0" stroke="#1F2937" stroke-width="3"/>
+  <text x="234" y="419" text-anchor="middle" fill="#1F2937" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="11" font-weight="bold">-</text>
+  <text x="234" y="446" text-anchor="middle" fill="#1F2937" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="bold">黑笔插 COM</text>
+
+  <text x="174" y="478" text-anchor="middle" fill="#475569" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="11">顺手测：保险丝两头应长鸣；开关 I 鸣 O 静</text>
+
+  <!-- RIGHT PANEL: 4 Test Point Cards (~600px wide) -->
+
+  <!-- Card 1: Main Input -->
+  <rect x="342" y="70" width="594" height="74" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2" rx="10"/>
+  <circle cx="370" cy="107" r="16" fill="#1E293B"/>
+  <text x="370" y="112" text-anchor="middle" fill="#FFFFFF" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="14" font-weight="bold">1</text>
+  <text x="400" y="96" fill="#0F172A" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="14" font-weight="bold">主电源输入端：红笔碰 +BATT，黑笔碰 GND</text>
+  <text x="400" y="120" fill="#15803D" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="12">✅ 正常：静音（或电容充电短嘀半秒后停）</text>
+  <text x="676" y="120" fill="#DC2626" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="bold">❌ 长鸣 → 查香蕉板/开关/磨破线</text>
+
+  <!-- Card 2 & 3: Radxa Zero 3W 40-Pin Zoom Diagram -->
+  <rect x="342" y="156" width="594" height="232" fill="#FFFFFF" stroke="#2563EB" stroke-width="2" rx="10"/>
+  <circle cx="370" cy="184" r="16" fill="#2563EB"/>
+  <text x="370" y="189" text-anchor="middle" fill="#FFFFFF" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="bold">2·3</text>
+  <text x="398" y="189" fill="#1E3A8A" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="14" font-weight="bold">Radxa Zero 3W 40Pin 排针定位图（5V 轨 &amp; 3.3V 轨防短路必测）</text>
+
+  <!-- PCB Board Outline (horizontal orientation: 40-pin on TOP edge, SD slot on LEFT, USB-C on BOTTOM) -->
+  <rect x="364" y="210" width="320" height="162" fill="#15803D" stroke="#14532D" stroke-width="2" rx="10"/>
+  <text x="402" y="348" text-anchor="middle" fill="#DCFCE7" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="11" font-weight="bold">microSD 卡槽端</text>
+  <rect x="364" y="270" width="26" height="46" fill="#94A3B8" stroke="#475569" rx="2"/>
+  <rect x="598" y="346" width="58" height="26" fill="#CBD5E1" stroke="#475569" rx="3"/>
+  <text x="627" y="363" text-anchor="middle" fill="#0F172A" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="10" font-weight="bold">USB-C</text>
+
+  <!-- 40-Pin Header Housing (Left zoomed pins 1..10) -->
+  <rect x="408" y="220" width="254" height="72" fill="#1E293B" stroke="#94A3B8" stroke-width="1.5" rx="6"/>
+
+  <!-- Outer / Top Row (Even: Pin 2, 4, 6, 8, 10) -->
+  <!-- Pin 2: 5V -->
+  <circle cx="436" cy="240" r="10" fill="#EF4444" stroke="#FFFFFF" stroke-width="1.5"/>
+  <text x="436" y="244" text-anchor="middle" fill="#FFFFFF" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="10" font-weight="bold">2</text>
+  <!-- Pin 4: 5V -->
+  <circle cx="482" cy="240" r="10" fill="#EF4444" stroke="#FFFFFF" stroke-width="1.5"/>
+  <text x="482" y="244" text-anchor="middle" fill="#FFFFFF" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="10" font-weight="bold">4</text>
+  <!-- Pin 6: GND -->
+  <circle cx="528" cy="240" r="10" fill="#0F172A" stroke="#F8FAFC" stroke-width="2"/>
+  <text x="528" y="244" text-anchor="middle" fill="#FFFFFF" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="10" font-weight="bold">6</text>
+  <!-- Pin 8, 10 dim -->
+  <circle cx="574" cy="240" r="8" fill="#64748B"/>
+  <text x="574" y="244" text-anchor="middle" fill="#E2E8F0" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="9">8</text>
+  <circle cx="620" cy="240" r="8" fill="#64748B"/>
+  <text x="620" y="244" text-anchor="middle" fill="#E2E8F0" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="9">10</text>
+  <text x="646" y="244" text-anchor="middle" fill="#94A3B8" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="11">...</text>
+
+  <!-- Inner / Bottom Row (Odd: Pin 1 SQUARE PAD!, 3, 5, 7, 9) -->
+  <!-- Pin 1: 3.3V SQUARE PAD + Triangle -->
+  <rect x="426" y="262" width="20" height="20" fill="#F59E0B" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="436" y="276" text-anchor="middle" fill="#0F172A" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="10" font-weight="bold">1</text>
+  <polygon points="415,272 423,267 423,277" fill="#FFFFFF"/>
+  <!-- Pin 3, 5, 7, 9 dim -->
+  <circle cx="482" cy="272" r="8" fill="#64748B"/>
+  <text x="482" y="276" text-anchor="middle" fill="#E2E8F0" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="9">3</text>
+  <circle cx="528" cy="272" r="8" fill="#64748B"/>
+  <text x="528" y="276" text-anchor="middle" fill="#E2E8F0" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="9">5</text>
+  <circle cx="574" cy="272" r="8" fill="#64748B"/>
+  <text x="574" y="276" text-anchor="middle" fill="#E2E8F0" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="9">7</text>
+  <circle cx="620" cy="272" r="8" fill="#64748B"/>
+  <text x="620" y="276" text-anchor="middle" fill="#E2E8F0" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="9">9</text>
+  <text x="646" y="276" text-anchor="middle" fill="#94A3B8" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="11">...</text>
+
+  <!-- Legend inside green PCB -->
+  <text x="536" y="312" text-anchor="middle" fill="#FDE047" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="11" font-weight="bold">▲ 1脚(方孔)=3.3V | 外排2/4=5V | 6脚=GND</text>
+  <text x="536" y="330" text-anchor="middle" fill="#DCFCE7" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="10">（板边为外排偶数脚，靠近芯片为内排奇数脚）</text>
+
+  <!-- Test Instructions for Card 2 & 3 on Right Side -->
+  <rect x="698" y="210" width="224" height="76" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.5" rx="8"/>
+  <text x="710" y="232" fill="#991B1B" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="bold">② 测 5V 供电轨：</text>
+  <text x="710" y="253" fill="#0F172A" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="12">红笔碰 2 或 4 脚，黑笔碰 6 脚</text>
+  <text x="710" y="273" fill="#15803D" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="bold">✅ 不可长鸣（长鸣=HAT错针/连锡）</text>
+
+  <rect x="698" y="296" width="224" height="76" fill="#FFFBEB" stroke="#D97706" stroke-width="1.5" rx="8"/>
+  <text x="710" y="318" fill="#92400E" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="bold">③ 测 3.3V 供电轨：</text>
+  <text x="710" y="339" fill="#0F172A" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="12">红笔碰 1 脚(方孔)，黑笔碰 6 脚</text>
+  <text x="710" y="359" fill="#15803D" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="bold">✅ 不可长鸣（长鸣=HAT/IMU短路）</text>
+
+  <!-- Card 4: HUB Bus Empty Port -->
+  <rect x="342" y="400" width="594" height="96" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2" rx="10"/>
+  <circle cx="370" cy="448" r="16" fill="#1E293B"/>
+  <text x="370" y="453" text-anchor="middle" fill="#FFFFFF" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="14" font-weight="bold">4</text>
+
+  <text x="400" y="428" fill="#0F172A" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="14" font-weight="bold">HUB 分线板任意空口（G / V / S 三针）</text>
+  <text x="400" y="453" fill="#334155" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="12">• Signal (S) 碰 Vcc (V) → 不可长鸣</text>
+  <text x="400" y="476" fill="#334155" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="12">• Signal (S) 碰 GND (G) → 不可长鸣（长鸣=某个3P线插反或削破搭连）</text>
+
+  <!-- Mini 3-pin G/V/S graphic on right of Card 4 -->
+  <rect x="786" y="414" width="134" height="68" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.5" rx="8"/>
+  <text x="808" y="438" fill="#1F2937" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="bold">G</text>
+  <circle cx="836" cy="434" r="5" fill="#1F2937"/>
+  <text x="808" y="456" fill="#DC2626" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="bold">V</text>
+  <circle cx="836" cy="452" r="5" fill="#DC2626"/>
+  <text x="808" y="474" fill="#D97706" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="bold">S</text>
+  <circle cx="836" cy="470" r="5" fill="#D97706"/>
+  <text x="880" y="446" text-anchor="middle" fill="#1E40AF" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="11" font-weight="bold">两两测</text>
+  <text x="880" y="464" text-anchor="middle" fill="#15803D" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="11" font-weight="bold">都不响 ✅</text>
+</svg>
