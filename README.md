@@ -44,6 +44,7 @@
 | [docs/00_硬件防呆与调试速查卡.md](./docs/00_硬件防呆与调试速查卡.md) | 15 舵机 ID 映射、URT-2 上断电顺序、`XY-SK35H` 分级限流表、4 步安全上线铁律与故障速查（建议打印贴桌前） | **Day 3–30 物理台必备** |
 | [docs/01_RL训练原理与PPO实战笔记.md](./docs/01_RL训练原理与PPO实战笔记.md) | 面向 DL 工程师的机器人 RL/PPO 完整原理笔记：61 维观测、IMU、Actor-Critic、TD Error/GAE/Clip/KL 代码拆解与 Sim2Real | **Day 2–5 & Day 21–24 随时翻阅** |
 | [docs/02_15关节映射与真机50Hz驱动解析.md](./docs/02_15关节映射与真机50Hz驱动解析.md) | 15 关节限位与 `DEFAULT_POSE` 对照表、官方 Rust `RobotIo` 架构与飞特 `HD-1910` 适配要点（模式 `33=4` / `0x0B` 校零） | **Day 3–14 装机与驱动参考** |
+| [docs/03_零基础电源组装_整机接线与万用表防短路指南.md](./docs/03_零基础电源组装_整机接线与万用表防短路指南.md) | 零焊接组装 `XY-SK35H` 限流电源、`URT-2` 写 ID、全机主供电/开关/保险丝接线图与德力西万用表防短路 4 步体检 | **Day 3–13 物理台必照做** |
 | [scripts/microduck_colab_train.ipynb](./scripts/microduck_colab_train.ipynb) | Google Colab Pro（L4/A100）一键环境配置、64 环境冒烟、4096 环境 PPO 训练与 ONNX 导出脚本 | **Day 2 & Day 22–24** |
 | [scripts/colab/](./scripts/colab/) | 原生 Windows 纯 CLI 驱动 Colab Pro（`google-colab-cli`）的可复用脚本集 | **Day 2 & Day 22–24** |
 
